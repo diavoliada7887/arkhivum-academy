@@ -1,0 +1,272 @@
+[
+  [
+    "Команды Linux",
+    "pwd",
+    "Показать текущий каталог?",
+    "pwd",
+    "ls",
+    "cd",
+    "pwd выводит абсолютный путь текущего каталога."
+  ],
+  [
+    "Команды Linux",
+    "ls -la",
+    "Показать все файлы каталога, включая скрытые, подробно?",
+    "ls -la",
+    "ls -lh",
+    "ls -d",
+    "Флаг -a включает скрытые файлы, -l — подробный формат."
+  ],
+  [
+    "Команды Linux",
+    "cd /srv",
+    "Перейти в каталог /srv?",
+    "cd /srv",
+    "mkdir /srv",
+    "pwd /srv",
+    "cd меняет рабочий каталог."
+  ],
+  [
+    "Команды Linux",
+    "mkdir -p /srv/academy/logs",
+    "Создать каталог /srv/academy/logs вместе с отсутствующими родителями?",
+    "mkdir -p /srv/academy/logs",
+    "touch /srv/academy/logs",
+    "mkdir /srv/academy/logs",
+    "-p создаёт отсутствующие родительские каталоги."
+  ],
+  [
+    "Команды Linux",
+    "cp config.example config.test",
+    "Скопировать config.example в config.test, сохранив исходник?",
+    "cp config.example config.test",
+    "mv config.example config.test",
+    "cat config.example config.test",
+    "cp копирует файл."
+  ],
+  [
+    "Команды Linux",
+    "mv draft.txt ready.txt",
+    "Переименовать draft.txt в ready.txt?",
+    "mv draft.txt ready.txt",
+    "cp draft.txt ready.txt",
+    "touch ready.txt",
+    "mv перемещает или переименовывает."
+  ],
+  [
+    "Команды Linux",
+    "cat /etc/os-release",
+    "Посмотреть сведения о дистрибутиве Linux из файла /etc/os-release?",
+    "cat /etc/os-release",
+    "ls /etc/os-release",
+    "cd /etc/os-release",
+    "cat выводит содержимое файла."
+  ],
+  [
+    "Команды Linux",
+    "nano config.test",
+    "Открыть config.test в редакторе Nano?",
+    "nano config.test",
+    "cat config.test",
+    "touch config.test",
+    "nano — текстовый редактор."
+  ],
+  [
+    "Команды Linux",
+    "rm -i draft.txt",
+    "Удалить учебный файл draft.txt с запросом подтверждения?",
+    "rm -i draft.txt",
+    "rm -f draft.txt",
+    "rmdir draft.txt",
+    "-i запрашивает подтверждение."
+  ],
+  [
+    "Команды Linux",
+    "df -h",
+    "Проверить свободное место на смонтированных файловых системах?",
+    "df -h",
+    "du -sh /srv",
+    "free -h",
+    "df показывает заполненность файловых систем."
+  ],
+  [
+    "Команды Linux",
+    "du -sh /srv",
+    "Узнать суммарный размер каталога /srv?",
+    "du -sh /srv",
+    "df -h /srv",
+    "ls -lh /srv",
+    "du оценивает занятое каталогом место."
+  ],
+  [
+    "Команды Linux",
+    "free -h",
+    "Проверить доступную оперативную память?",
+    "free -h",
+    "df -h",
+    "uptime",
+    "free показывает память и swap."
+  ],
+  [
+    "Команды Linux",
+    "top",
+    "Интерактивно наблюдать нагрузку процессов?",
+    "top",
+    "ps aux",
+    "uptime",
+    "top регулярно обновляет сведения о процессах."
+  ],
+  [
+    "Команды Linux",
+    "ps aux",
+    "Получить снимок списка процессов всех пользователей?",
+    "ps aux",
+    "top",
+    "free -h",
+    "ps aux выводит список процессов без интерактивного режима."
+  ],
+  [
+    "Команды Linux",
+    "uptime",
+    "Узнать время работы сервера и среднюю нагрузку?",
+    "uptime",
+    "date",
+    "free -h",
+    "uptime показывает длительность работы и load average."
+  ],
+  [
+    "Команды Linux",
+    "ip addr",
+    "Посмотреть IP-адреса сетевых интерфейсов?",
+    "ip addr",
+    "ip route",
+    "ss -ltn",
+    "ip addr показывает адреса интерфейсов."
+  ],
+  [
+    "Команды Linux",
+    "ip route",
+    "Посмотреть таблицу маршрутизации?",
+    "ip route",
+    "ip addr",
+    "dig example.com",
+    "ip route выводит маршруты."
+  ],
+  [
+    "Команды Linux",
+    "ss -ltn",
+    "Посмотреть прослушиваемые TCP-порты без разрешения имён?",
+    "ss -ltn",
+    "ss -lun",
+    "ip route",
+    "-l listening, -t TCP, -n числовой вывод."
+  ],
+  [
+    "Команды Linux",
+    "ping -c 4 192.0.2.1",
+    "Отправить четыре ICMP echo-запроса на учебный адрес 192.0.2.1?",
+    "ping -c 4 192.0.2.1",
+    "ping -i 4 192.0.2.1",
+    "curl 192.0.2.1",
+    "-c задаёт количество запросов; адрес учебный."
+  ],
+  [
+    "Команды Linux",
+    "curl -I https://example.com",
+    "Запросить HTTP-заголовки через HEAD?",
+    "curl -I https://example.com",
+    "curl -o headers.txt https://example.com",
+    "dig example.com",
+    "-I выполняет HEAD для HTTP."
+  ],
+  [
+    "Команды Linux",
+    "dig example.com A",
+    "Запросить DNS-запись A домена example.com?",
+    "dig example.com A",
+    "ip addr",
+    "dig example.com MX",
+    "A содержит IPv4-адрес."
+  ],
+  [
+    "Команды Linux",
+    "ssh admin@server",
+    "Подключиться к терминалу сервера server под пользователем admin?",
+    "ssh admin@server",
+    "scp admin@server",
+    "curl admin@server",
+    "ssh открывает удалённую сессию."
+  ],
+  [
+    "Команды Linux",
+    "scp report.txt admin@server:/tmp/",
+    "Скопировать report.txt на удалённый сервер в /tmp/ по SSH?",
+    "scp report.txt admin@server:/tmp/",
+    "ssh admin@server:/tmp/",
+    "cp report.txt admin@server:/tmp/",
+    "scp передаёт файл через SSH."
+  ],
+  [
+    "Команды Linux",
+    "git status",
+    "Проверить состояние рабочей копии Git?",
+    "git status",
+    "git log",
+    "git pull",
+    "status показывает изменения и состояние индекса."
+  ],
+  [
+    "Команды Linux",
+    "git diff",
+    "Посмотреть незастейдженные изменения отслеживаемых файлов?",
+    "git diff",
+    "git status",
+    "git log",
+    "git diff сравнивает рабочее дерево с индексом."
+  ],
+  [
+    "Команды Linux",
+    "git log -5",
+    "Посмотреть пять последних коммитов?",
+    "git log -5",
+    "git diff -5",
+    "git status -5",
+    "-5 ограничивает число коммитов."
+  ],
+  [
+    "Команды Linux",
+    "systemctl status academy",
+    "Проверить состояние учебной службы academy?",
+    "systemctl status academy",
+    "systemctl enable academy",
+    "systemctl restart academy",
+    "status не перезапускает службу."
+  ],
+  [
+    "Команды Linux",
+    "journalctl -u academy -n 50",
+    "Посмотреть последние 50 записей журнала службы academy?",
+    "journalctl -u academy -n 50",
+    "journalctl -n 50",
+    "systemctl status academy",
+    "-u выбирает службу, -n число записей."
+  ],
+  [
+    "Команды Linux",
+    "chmod 600 config.test",
+    "Разрешить чтение и запись файла config.test только владельцу?",
+    "chmod 600 config.test",
+    "chmod 644 config.test",
+    "chmod 700 config.test",
+    "600 соответствует rw-------."
+  ],
+  [
+    "Команды Linux",
+    "sudo systemctl restart academy",
+    "Перезапустить учебную службу academy с повышенными правами?",
+    "sudo systemctl restart academy",
+    "sudo systemctl enable academy",
+    "sudo systemctl status academy",
+    "restart останавливает и заново запускает службу; выполнять только согласованно."
+  ]
+]
